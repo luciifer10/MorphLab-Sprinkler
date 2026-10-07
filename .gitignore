@@ -13,7 +13,6 @@ Release/
 
 # IDE
 .idea/
-.vscode/
 
 # Temporary files
 *.tmp
@@ -25,10 +24,15 @@ Thumbs.db
 .DS_Store
 
 # Secrets
-.env
 *.pfx
 *.key
 secrets.json
 
 # Revit family files
 *.rfa
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
